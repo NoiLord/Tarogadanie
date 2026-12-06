@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+User-agent: Yandex
+Allow: /
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&ysclid&fbclid&gclid&rec /
+
+Sitemap: https://xn-----6kcbabrefl6ae3ckj5a6a4w.xn--p1ai/sitemap.xml
+Host: https://xn-----6kcbabrefl6ae3ckj5a6a4w.xn--p1ai
