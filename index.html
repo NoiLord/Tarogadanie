@@ -1,0 +1,2653 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Эльвира Тлевцежева — Таро, Гадание, Магия Онлайн</title>
+  <meta name="description" content="Ответы на вопросы через гадание на классических картах и картах Таро. Личные консультации 24/7 и индивидуальные амулеты от Эльвиры Тлевцежевой." />
+  <meta name="keywords" content="таро, гадание, магия, обряд, расклад, Эльвира Тлевцежева, амулеты" />
+  <meta property="og:title" content="Эльвира Тлевцежева — Таро, Гадание, Магия Онлайн" />
+  <meta property="og:description" content="Ответы на вопросы через гадание на классических картах и картах Таро." />
+  <meta property="og:image" content="assets/og_hero.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@100..900&family=Roboto+Flex:wdth,wght@62..125,100..900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --u: min(calc(100vw / 1440), 1.333px);
+      --paper: #dadada;
+      --paper-card: #cdcdcd;
+      --ink: #111111;
+      --black: #000000;
+      --light: #f4f4f4;
+      --muted: #6f6f6f;
+      --card-light: #d6d6d6;
+      --card-dark: #262626;
+      --card-charcoal: #141414;
+      --hairline: rgba(255, 255, 255, 0.16);
+      --hairline-strong: rgba(255, 255, 255, 0.28);
+      --font-ui: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: 'Roboto Flex', 'Inter Tight', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--black);
+      color: var(--light);
+      font-family: var(--font-ui);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background: var(--black);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* ==================== SECTION 1: HERO ==================== */
+    .hero-wrap {
+      background: var(--paper);
+      color: var(--ink);
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .hero {
+      position: relative;
+      width: calc(1440 * var(--u));
+      height: calc(938 * var(--u));
+      margin: 0 auto;
+      background: var(--paper);
+      overflow: hidden;
+    }
+
+    /* Centered Editorial Portrait */
+    .hero-photo-wrap {
+      position: absolute;
+      left: calc(338 * var(--u));
+      top: calc(18 * var(--u));
+      width: calc(764 * var(--u));
+      height: calc(922 * var(--u));
+      z-index: 1;
+      pointer-events: none;
+      mix-blend-mode: multiply;
+      will-change: transform, opacity;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+    }
+
+    .hero-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      filter: grayscale(100%) contrast(1.14) brightness(1.05);
+    }
+
+    /* Subtle bottom vignette on photo for legibility of bottom wordmarks */
+    .hero-photo-vignette {
+      position: absolute;
+      left: calc(338 * var(--u));
+      bottom: 0;
+      width: calc(764 * var(--u));
+      height: calc(150 * var(--u));
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.52) 0%, rgba(0, 0, 0, 0) 100%);
+      z-index: 2;
+      pointer-events: none;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+    }
+
+    /* Segmented Navigation Pill */
+    .nav-pill {
+      position: absolute;
+      left: calc(57 * var(--u));
+      top: calc(61 * var(--u));
+      height: calc(48 * var(--u));
+      padding: calc(4 * var(--u));
+      background: #ffffff;
+      border-radius: calc(999 * var(--u));
+      display: inline-flex;
+      align-items: center;
+      gap: calc(2 * var(--u));
+      z-index: 20;
+      box-shadow: 0 calc(4 * var(--u)) calc(20 * var(--u)) rgba(0, 0, 0, 0.05);
+    }
+
+    .nav-slider {
+      position: absolute;
+      top: calc(4 * var(--u));
+      left: calc(4 * var(--u));
+      height: calc(40 * var(--u));
+      border-radius: calc(999 * var(--u));
+      background: var(--ink);
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), width 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .nav-link {
+      position: relative;
+      z-index: 1;
+      height: calc(40 * var(--u));
+      padding: 0 calc(18 * var(--u));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: calc(14 * var(--u));
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      border-radius: calc(999 * var(--u));
+      transition: color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link.is-hovered {
+      color: #ffffff;
+    }
+
+    /* Top Right Schedule & CTA */
+    .hero-schedule {
+      position: absolute;
+      left: calc(1002 * var(--u));
+      top: calc(68 * var(--u));
+      font-size: calc(13.5 * var(--u));
+      line-height: 1.32;
+      font-weight: 500;
+      color: var(--ink);
+      z-index: 10;
+    }
+
+    .hero-schedule span {
+      display: block;
+      color: rgba(17, 17, 17, 0.56);
+    }
+
+    .btn-black {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: calc(8 * var(--u));
+      background: var(--ink);
+      color: #ffffff;
+      font-size: calc(14 * var(--u));
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      border-radius: calc(999 * var(--u));
+      padding: 0 calc(20 * var(--u));
+      height: calc(46 * var(--u));
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-black:hover {
+      transform: translateY(-1px);
+      background: #242424;
+      box-shadow: 0 calc(8 * var(--u)) calc(20 * var(--u)) rgba(0, 0, 0, 0.14);
+    }
+
+    .hero-top-cta {
+      position: absolute;
+      left: calc(1237 * var(--u));
+      top: calc(63 * var(--u));
+      width: calc(146 * var(--u));
+      z-index: 10;
+    }
+
+    .hero-top-cta .cta-icon-only {
+      display: none;
+    }
+
+    /* Display Title */
+    .hero-title-block {
+      position: absolute;
+      left: calc(57 * var(--u));
+      top: calc(246 * var(--u));
+      z-index: 10;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-variation-settings: "wdth" 104, "wght" 640;
+      font-size: calc(90 * var(--u));
+      line-height: 0.86;
+      letter-spacing: -0.055em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .line-mask {
+      display: block;
+      overflow: hidden;
+      padding-bottom: calc(6 * var(--u));
+    }
+
+    .line-inner {
+      display: inline-block;
+      will-change: transform, opacity;
+    }
+
+    .hero-tag {
+      position: absolute;
+      left: calc(286 * var(--u));
+      top: calc(24 * var(--u));
+      font-family: var(--font-ui);
+      font-size: calc(16 * var(--u));
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    /* About Copy & CTA */
+    .hero-about {
+      position: absolute;
+      left: calc(57 * var(--u));
+      top: calc(456 * var(--u));
+      width: calc(300 * var(--u));
+      z-index: 10;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: calc(7 * var(--u));
+      font-size: calc(12.5 * var(--u));
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: calc(14 * var(--u));
+    }
+
+    .hero-kicker .dot {
+      width: calc(7 * var(--u));
+      height: calc(7 * var(--u));
+      border-radius: 50%;
+      background: var(--ink);
+    }
+
+    .hero-desc {
+      font-size: calc(14.5 * var(--u));
+      line-height: 1.45;
+      font-weight: 500;
+      color: rgba(17, 17, 17, 0.82);
+      margin-bottom: calc(22 * var(--u));
+    }
+
+    /* Stats Frame Bottom Left */
+    .hero-stats {
+      position: absolute;
+      left: calc(57 * var(--u));
+      top: calc(693 * var(--u));
+      width: calc(348 * var(--u));
+      height: calc(208 * var(--u));
+      background: var(--paper-card);
+      border-radius: calc(12 * var(--u));
+      padding: calc(6 * var(--u));
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: calc(6 * var(--u));
+      z-index: 10;
+    }
+
+    .stat-dark {
+      background: var(--ink);
+      color: #ffffff;
+      border-radius: calc(8 * var(--u));
+      padding: calc(12 * var(--u));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .stat-dark-num {
+      font-family: var(--font-display);
+      font-variation-settings: "wdth" 102, "wght" 600;
+      font-size: calc(26 * var(--u));
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+
+    .stat-dark-sub {
+      font-size: calc(11.5 * var(--u));
+      color: rgba(255, 255, 255, 0.62);
+      margin-top: calc(3 * var(--u));
+    }
+
+    .topic-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: calc(4 * var(--u));
+      margin: calc(8 * var(--u)) 0;
+    }
+
+    .topic-chip {
+      font-size: calc(9.5 * var(--u));
+      color: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: calc(4 * var(--u));
+      padding: calc(3 * var(--u)) calc(4 * var(--u));
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .stat-white-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #ffffff;
+      color: var(--ink);
+      border-radius: calc(6 * var(--u));
+      padding: calc(6 * var(--u)) calc(9 * var(--u));
+      font-size: calc(11.5 * var(--u));
+      font-weight: 600;
+      transition: transform 0.2s ease;
+    }
+
+    .stat-white-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .stat-photo {
+      position: relative;
+      border-radius: calc(8 * var(--u));
+      overflow: hidden;
+      background: #161616;
+      color: #ffffff;
+    }
+
+    .stat-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      filter: grayscale(100%) contrast(1.1) brightness(0.76);
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .stat-photo:hover img {
+      transform: scale(1.06);
+    }
+
+    .stat-photo-overlay {
+      position: absolute;
+      inset: 0;
+      padding: calc(11 * var(--u));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.08) 45%, rgba(0, 0, 0, 0.78) 100%);
+    }
+
+    .stat-photo-top {
+      font-size: calc(10.5 * var(--u));
+      color: rgba(255, 255, 255, 0.8);
+      padding-bottom: calc(6 * var(--u));
+      border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .stat-photo-bottom {
+      text-align: right;
+    }
+
+    .stat-photo-num {
+      font-family: var(--font-display);
+      font-variation-settings: "wdth" 102, "wght" 600;
+      font-size: calc(24 * var(--u));
+      line-height: 1;
+    }
+
+    .stat-photo-caption {
+      font-size: calc(10.5 * var(--u));
+      line-height: 1.25;
+      color: rgba(255, 255, 255, 0.78);
+      margin-top: calc(3 * var(--u));
+    }
+
+    /* Brand Plate Over Center Portrait */
+    .brand-plate {
+      position: absolute;
+      left: calc(532 * var(--u));
+      top: calc(444 * var(--u));
+      width: calc(376 * var(--u));
+      height: calc(73 * var(--u));
+      background: rgba(16, 16, 16, 0.74);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: calc(12 * var(--u));
+      padding: 0 calc(20 * var(--u));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #ffffff;
+      z-index: 12;
+      box-shadow: 0 calc(16 * var(--u)) calc(40 * var(--u)) rgba(0, 0, 0, 0.22);
+    }
+
+    .brand-plate-left {
+      display: flex;
+      align-items: center;
+      gap: calc(12 * var(--u));
+    }
+
+    .brand-mark {
+      width: calc(22 * var(--u));
+      height: calc(22 * var(--u));
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-variation-settings: "wdth" 112, "wght" 600;
+      font-size: calc(16.5 * var(--u));
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .brand-menu-btn {
+      width: calc(24 * var(--u));
+      height: calc(24 * var(--u));
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: calc(5 * var(--u));
+      opacity: 0.85;
+      transition: opacity 0.2s ease;
+    }
+
+    .brand-menu-btn:hover {
+      opacity: 1;
+    }
+
+    .brand-menu-btn span {
+      display: block;
+      width: 100%;
+      height: 1.5px;
+      background: #ffffff;
+    }
+
+    /* Hero Bottom Wordmarks Across Portrait */
+    .hero-wordmarks {
+      position: absolute;
+      left: 50%;
+      top: calc(864 * var(--u));
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: calc(22 * var(--u));
+      color: rgba(255, 255, 255, 0.9);
+      font-size: calc(14 * var(--u));
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      z-index: 10;
+      white-space: nowrap;
+    }
+
+    .hero-wordmarks .sep {
+      opacity: 0.45;
+    }
+
+    /* Right Column Elements */
+    .frosted-pill {
+      position: absolute;
+      right: calc(57 * var(--u));
+      top: calc(258 * var(--u));
+      display: inline-flex;
+      align-items: center;
+      gap: calc(10 * var(--u));
+      padding: calc(8 * var(--u)) calc(14 * var(--u)) calc(8 * var(--u)) calc(9 * var(--u));
+      background: rgba(255, 255, 255, 0.62);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      border-radius: calc(999 * var(--u));
+      font-size: calc(13.5 * var(--u));
+      font-weight: 600;
+      color: var(--ink);
+      z-index: 10;
+    }
+
+    .check-disc {
+      width: calc(22 * var(--u));
+      height: calc(22 * var(--u));
+      border-radius: 50%;
+      background: var(--ink);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-avail {
+      position: absolute;
+      right: calc(57 * var(--u));
+      top: calc(440 * var(--u));
+      text-align: right;
+      font-size: calc(14.5 * var(--u));
+      line-height: 1.38;
+      font-weight: 500;
+      color: var(--ink);
+      z-index: 10;
+    }
+
+    .hero-avail .avail-line {
+      display: inline-flex;
+      align-items: center;
+      gap: calc(7 * var(--u));
+      color: rgba(17, 17, 17, 0.68);
+    }
+
+    .hero-avail .pulse-dot {
+      width: calc(7 * var(--u));
+      height: calc(7 * var(--u));
+      border-radius: 50%;
+      background: var(--ink);
+      display: inline-block;
+    }
+
+    /* Video Card Right Bottom */
+    .video-feature {
+      position: absolute;
+      right: calc(57 * var(--u));
+      top: calc(564 * var(--u));
+      width: calc(264 * var(--u));
+      z-index: 10;
+    }
+
+    .video-feature-meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: calc(10 * var(--u));
+      font-size: calc(13 * var(--u));
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .video-feature-meta .muted {
+      color: rgba(17, 17, 17, 0.56);
+      font-size: calc(12 * var(--u));
+    }
+
+    .video-feature-title {
+      font-size: calc(16 * var(--u));
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: calc(10 * var(--u));
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .video-card {
+      position: relative;
+      width: 100%;
+      height: calc(196 * var(--u));
+      border-radius: calc(12 * var(--u));
+      overflow: hidden;
+      background: #111;
+      display: block;
+      text-align: left;
+    }
+
+    .video-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      filter: grayscale(100%) contrast(1.12);
+      transform: scale(1.06);
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+    }
+
+    .video-card:hover img {
+      transform: scale(1.15);
+      filter: grayscale(40%) contrast(1.08);
+    }
+
+    .video-card-shade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.62) 100%);
+    }
+
+    .video-card-arrow {
+      position: absolute;
+      top: calc(14 * var(--u));
+      right: calc(14 * var(--u));
+      width: calc(40 * var(--u));
+      height: calc(40 * var(--u));
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease;
+    }
+
+    .video-card:hover .video-card-arrow {
+      transform: rotate(45deg);
+      background: rgba(255, 255, 255, 0.34);
+    }
+
+    .video-card-bottom {
+      position: absolute;
+      left: calc(14 * var(--u));
+      right: calc(14 * var(--u));
+      bottom: calc(14 * var(--u));
+    }
+
+    .video-card-label {
+      color: #ffffff;
+      font-size: calc(12.5 * var(--u));
+      font-weight: 500;
+      margin-bottom: calc(8 * var(--u));
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .video-progress-track {
+      width: 100%;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.35);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .video-progress-fill {
+      width: 68%;
+      height: 100%;
+      background: #ffffff;
+      transform-origin: left center;
+    }
+
+    /* ==================== SECTION 2: BAR & MANIFESTO ==================== */
+    .divider-bar {
+      width: 100%;
+      background: var(--black);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .divider-bar-inner {
+      width: calc(1302 * var(--u));
+      height: calc(111 * var(--u));
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-display);
+      font-variation-settings: "wdth" 112, "wght" 500;
+      font-size: calc(14 * var(--u));
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .bar-muted {
+      color: var(--muted);
+    }
+
+    .scroll-cue {
+      display: inline-flex;
+      align-items: center;
+      gap: calc(12 * var(--u));
+      color: var(--light);
+      transition: opacity 0.2s ease;
+    }
+
+    .scroll-cue:hover {
+      opacity: 0.78;
+    }
+
+    .scroll-cue-circle {
+      width: calc(30 * var(--u));
+      height: calc(30 * var(--u));
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--black);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: calc(14 * var(--u));
+    }
+
+    .statement-section {
+      background: var(--black);
+      padding: calc(170 * var(--u)) calc(40 * var(--u)) calc(210 * var(--u));
+      text-align: center;
+    }
+
+    .statement-text {
+      max-width: calc(860 * var(--u));
+      margin: 0 auto;
+      font-size: calc(50 * var(--u));
+      line-height: 1.3;
+      letter-spacing: -0.028em;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .statement-text .word {
+      display: inline-block;
+      color: var(--muted);
+      transition: color 0.12s linear;
+      will-change: color;
+    }
+
+    .statement-sub {
+      max-width: calc(640 * var(--u));
+      margin: calc(130 * var(--u)) auto 0;
+      font-size: calc(23 * var(--u));
+      line-height: 1.42;
+      letter-spacing: -0.02em;
+      font-weight: 500;
+      color: var(--light);
+    }
+
+    .statement-sub .dim {
+      color: var(--muted);
+    }
+
+    /* ==================== SECTION 3: BORDERED PANELS ==================== */
+    .panels-section {
+      background: var(--black);
+      padding: 0 0 calc(140 * var(--u));
+    }
+
+    .bordered-panel {
+      width: calc(1302 * var(--u));
+      margin: 0 auto;
+      border: 1px solid var(--hairline-strong);
+      border-radius: calc(14 * var(--u));
+      padding: calc(48 * var(--u));
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bordered-panel + .bordered-panel {
+      margin-top: calc(44 * var(--u));
+    }
+
+    /* Tariffs Panel (Orvante Trust Panel Layout) */
+    .tariffs-grid {
+      display: grid;
+      grid-template-columns: calc(376 * var(--u)) 1fr;
+      gap: calc(32 * var(--u));
+      align-items: center;
+    }
+
+    .panel-lead {
+      position: relative;
+      padding-bottom: calc(20 * var(--u));
+    }
+
+    .panel-heading {
+      font-size: calc(46 * var(--u));
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      font-weight: 500;
+      color: var(--light);
+      margin-bottom: calc(22 * var(--u));
+      position: relative;
+      z-index: 2;
+    }
+
+    .panel-copy {
+      font-size: calc(14.5 * var(--u));
+      line-height: 1.55;
+      color: rgba(244, 244, 244, 0.68);
+      max-width: calc(290 * var(--u));
+      position: relative;
+      z-index: 2;
+    }
+
+    .glass-tile {
+      position: absolute;
+      width: calc(72 * var(--u));
+      height: calc(72 * var(--u));
+      border-radius: calc(12 * var(--u));
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .glass-tile.tile-1 {
+      top: calc(-14 * var(--u));
+      right: calc(8 * var(--u));
+    }
+
+    .glass-tile.tile-2 {
+      bottom: calc(-4 * var(--u));
+      right: calc(8 * var(--u));
+    }
+
+    .tariff-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: calc(16 * var(--u));
+    }
+
+    .tariff-card {
+      min-height: calc(336 * var(--u));
+      border-radius: calc(10 * var(--u));
+      padding: calc(24 * var(--u));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+
+    .tariff-card:hover {
+      transform: translateY(calc(-6 * var(--u)));
+    }
+
+    .tariff-card.is-light {
+      background: var(--card-light);
+      color: var(--ink);
+    }
+
+    .tariff-card.is-dark {
+      background: var(--card-dark);
+      color: var(--light);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .tariff-card.is-charcoal {
+      background: var(--card-charcoal);
+      color: var(--light);
+      border: 1px solid var(--hairline-strong);
+    }
+
+    .tariff-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: calc(8 * var(--u));
+      margin-bottom: calc(16 * var(--u));
+    }
+
+    .tariff-name {
+      font-size: calc(16 * var(--u));
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .tariff-badge {
+      font-size: calc(11 * var(--u));
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: calc(4 * var(--u)) calc(10 * var(--u));
+      border-radius: calc(999 * var(--u));
+      background: #ffffff;
+      color: var(--black);
+    }
+
+    .tariff-price {
+      font-family: var(--font-display);
+      font-variation-settings: "wdth" 102, "wght" 620;
+      font-size: calc(40 * var(--u));
+      line-height: 1;
+      letter-spacing: -0.035em;
+      margin-bottom: calc(18 * var(--u));
+    }
+
+    .tariff-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: calc(9 * var(--u));
+      margin-bottom: calc(24 * var(--u));
+      font-size: calc(13.5 * var(--u));
+      line-height: 1.35;
+    }
+
+    .tariff-list li {
+      display: flex;
+      align-items: center;
+      gap: calc(8 * var(--u));
+      opacity: 0.85;
+    }
+
+    .tariff-list li::before {
+      content: "";
+      width: calc(5 * var(--u));
+      height: calc(5 * var(--u));
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+      opacity: 0.65;
+    }
+
+    .tariff-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: calc(44 * var(--u));
+      padding: 0 calc(16 * var(--u));
+      border-radius: calc(999 * var(--u));
+      font-size: calc(13.5 * var(--u));
+      font-weight: 600;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .tariff-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .tariff-card.is-light .tariff-btn {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    .tariff-card.is-dark .tariff-btn {
+      background: #ffffff;
+      color: var(--ink);
+    }
+
+    .tariff-card.is-charcoal .tariff-btn {
+      background: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+    }
+
+    /* Amulets Catalog Panel */
+    .section-header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: calc(24 * var(--u));
+      margin-bottom: calc(34 * var(--u));
+      padding-bottom: calc(24 * var(--u));
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .section-title-md {
+      font-size: calc(42 * var(--u));
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      font-weight: 500;
+    }
+
+    .section-note {
+      font-size: calc(14 * var(--u));
+      color: var(--muted);
+      max-width: calc(380 * var(--u));
+      text-align: right;
+      line-height: 1.45;
+    }
+
+    .amulets-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: calc(20 * var(--u));
+    }
+
+    .amulet-card {
+      background: #0d0d0d;
+      border: 1px solid var(--hairline);
+      border-radius: calc(10 * var(--u));
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+
+    .amulet-card:hover {
+      transform: translateY(calc(-6 * var(--u)));
+      border-color: rgba(255, 255, 255, 0.38);
+    }
+
+    .amulet-img-wrap {
+      position: relative;
+      aspect-ratio: 1 / 0.92;
+      overflow: hidden;
+      background: #161616;
+    }
+
+    .amulet-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(100%) contrast(1.08);
+      transition: filter 0.45s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .amulet-card:hover .amulet-img-wrap img {
+      filter: grayscale(0%) contrast(1.04);
+      transform: scale(1.05);
+    }
+
+    .amulet-tag {
+      position: absolute;
+      top: calc(14 * var(--u));
+      left: calc(14 * var(--u));
+      background: rgba(0, 0, 0, 0.68);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      font-size: calc(11 * var(--u));
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: calc(5 * var(--u)) calc(10 * var(--u));
+      border-radius: calc(999 * var(--u));
+    }
+
+    .amulet-body {
+      padding: calc(22 * var(--u));
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .amulet-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: calc(12 * var(--u));
+      margin-bottom: calc(10 * var(--u));
+    }
+
+    .amulet-title {
+      font-size: calc(22 * var(--u));
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .amulet-price {
+      font-family: var(--font-display);
+      font-variation-settings: "wdth" 102, "wght" 600;
+      font-size: calc(22 * var(--u));
+      color: var(--light);
+      white-space: nowrap;
+    }
+
+    .amulet-desc {
+      font-size: calc(14 * var(--u));
+      line-height: 1.5;
+      color: rgba(244, 244, 244, 0.68);
+      margin-bottom: calc(22 * var(--u));
+      flex: 1;
+    }
+
+    .amulet-actions {
+      display: flex;
+      align-items: center;
+      gap: calc(10 * var(--u));
+    }
+
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: calc(8 * var(--u));
+      height: calc(42 * var(--u));
+      padding: 0 calc(18 * var(--u));
+      border-radius: calc(999 * var(--u));
+      background: #ffffff;
+      color: var(--ink);
+      font-size: calc(13.5 * var(--u));
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-white:hover {
+      transform: translateY(-1px);
+      background: #e6e6e6;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: calc(42 * var(--u));
+      padding: 0 calc(14 * var(--u));
+      border-radius: calc(999 * var(--u));
+      border: 1px solid var(--hairline-strong);
+      color: rgba(244, 244, 244, 0.86);
+      font-size: calc(13 * var(--u));
+      font-weight: 500;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-ghost:hover {
+      border-color: #ffffff;
+      color: #ffffff;
+    }
+
+    /* Reviews + Editorial Portrait Panel */
+    .reviews-layout {
+      display: grid;
+      grid-template-columns: 1fr calc(268 * var(--u));
+      gap: calc(20 * var(--u));
+      align-items: stretch;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: calc(16 * var(--u));
+    }
+
+    .review-card {
+      background: #0d0d0d;
+      border: 1px solid var(--hairline);
+      border-radius: calc(10 * var(--u));
+      padding: calc(22 * var(--u));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: calc(16 * var(--u));
+      transition: transform 0.3s ease, border-color 0.25s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(calc(-4 * var(--u)));
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+
+    .review-quote {
+      font-size: calc(14.5 * var(--u));
+      line-height: 1.56;
+      color: rgba(244, 244, 244, 0.86);
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: calc(12 * var(--u));
+      padding-top: calc(14 * var(--u));
+      border-top: 1px solid var(--hairline);
+    }
+
+    .review-avatar {
+      width: calc(44 * var(--u));
+      height: calc(44 * var(--u));
+      border-radius: 50%;
+      object-fit: cover;
+      filter: grayscale(100%) contrast(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      flex-shrink: 0;
+    }
+
+    .review-name {
+      font-size: calc(14 * var(--u));
+      font-weight: 600;
+      color: var(--light);
+    }
+
+    .review-role {
+      font-size: calc(12 * var(--u));
+      color: var(--muted);
+      margin-top: calc(2 * var(--u));
+    }
+
+    .editorial-portrait-card {
+      position: relative;
+      border-radius: calc(10 * var(--u));
+      overflow: hidden;
+      border: 1px solid var(--hairline);
+      min-height: calc(360 * var(--u));
+      background: #141414;
+    }
+
+    .editorial-portrait-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      filter: grayscale(100%) contrast(1.1);
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .editorial-portrait-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .editorial-portrait-caption {
+      position: absolute;
+      left: calc(16 * var(--u));
+      right: calc(16 * var(--u));
+      bottom: calc(16 * var(--u));
+      padding: calc(12 * var(--u)) calc(14 * var(--u));
+      background: rgba(0, 0, 0, 0.66);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: calc(8 * var(--u));
+      font-size: calc(12.5 * var(--u));
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    /* Master Gallery Strip */
+    .gallery-strip {
+      margin-top: calc(28 * var(--u));
+      padding-top: calc(28 * var(--u));
+      border-top: 1px solid var(--hairline);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: calc(14 * var(--u));
+    }
+
+    .gallery-thumb {
+      aspect-ratio: 4 / 5;
+      border-radius: calc(8 * var(--u));
+      overflow: hidden;
+      border: 1px solid var(--hairline);
+      background: #141414;
+      position: relative;
+    }
+
+    .gallery-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+      filter: grayscale(100%) contrast(1.06);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+    }
+
+    .gallery-thumb:hover img {
+      transform: scale(1.06);
+      filter: grayscale(0%) contrast(1.04);
+    }
+
+    /* Contacts & Payment Panel */
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr 1.1fr;
+      gap: calc(36 * var(--u));
+      align-items: start;
+    }
+
+    .contact-kicker {
+      font-size: calc(12 * var(--u));
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: calc(14 * var(--u));
+    }
+
+    .contact-phone {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-variation-settings: "wdth" 102, "wght" 600;
+      font-size: calc(36 * var(--u));
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--light);
+      margin-bottom: calc(12 * var(--u));
+      transition: opacity 0.2s ease;
+    }
+
+    .contact-phone:hover {
+      opacity: 0.78;
+    }
+
+    .contact-hours {
+      font-size: calc(14.5 * var(--u));
+      color: rgba(244, 244, 244, 0.72);
+      line-height: 1.5;
+    }
+
+    .social-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: calc(10 * var(--u));
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: calc(7 * var(--u));
+      height: calc(40 * var(--u));
+      padding: 0 calc(16 * var(--u));
+      border-radius: calc(999 * var(--u));
+      border: 1px solid var(--hairline-strong);
+      font-size: calc(13.5 * var(--u));
+      font-weight: 500;
+      color: var(--light);
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .social-pill:hover {
+      background: #ffffff;
+      color: var(--ink);
+      transform: translateY(-1px);
+    }
+
+    .payment-box {
+      display: flex;
+      align-items: center;
+      gap: calc(18 * var(--u));
+      background: #0d0d0d;
+      border: 1px solid var(--hairline);
+      border-radius: calc(10 * var(--u));
+      padding: calc(16 * var(--u));
+    }
+
+    .qr-frame {
+      width: calc(92 * var(--u));
+      height: calc(92 * var(--u));
+      background: #ffffff;
+      border-radius: calc(8 * var(--u));
+      padding: calc(6 * var(--u));
+      flex-shrink: 0;
+    }
+
+    .qr-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .payment-links {
+      display: flex;
+      flex-direction: column;
+      gap: calc(8 * var(--u));
+      flex: 1;
+    }
+
+    .payment-links .btn-white,
+    .payment-links .btn-ghost {
+      width: 100%;
+      justify-content: space-between;
+      height: calc(38 * var(--u));
+      font-size: calc(13 * var(--u));
+    }
+
+    /* Footer */
+    .site-footer {
+      width: calc(1302 * var(--u));
+      margin: calc(48 * var(--u)) auto 0;
+      padding-top: calc(24 * var(--u));
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: calc(13 * var(--u));
+      color: var(--muted);
+    }
+
+    /* ==================== MODALS ==================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 100;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-dialog {
+      position: relative;
+      width: min(920px, 100%);
+      background: #0d0d0d;
+      border: 1px solid var(--hairline-strong);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      transition: background 0.2s ease;
+    }
+
+    .modal-close:hover {
+      background: #ffffff;
+      color: #000000;
+    }
+
+    .video-embed-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+
+    .video-embed-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .lightbox-img {
+      max-height: 84vh;
+      width: auto;
+      max-width: 100%;
+      margin: 0 auto;
+      display: block;
+    }
+
+    /* Scroll reveal helper */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== MOBILE (<= 760px) ==================== */
+    @media (max-width: 760px) {
+      :root {
+        --u: calc(100vw / 390);
+      }
+
+      .hero {
+        width: 100%;
+        height: auto;
+        padding: calc(18 * var(--u)) calc(18 * var(--u)) calc(34 * var(--u));
+        display: flex;
+        flex-direction: column;
+        gap: calc(20 * var(--u));
+      }
+
+      .nav-pill,
+      .hero-top-cta,
+      .hero-schedule,
+      .hero-title-block,
+      .hero-about,
+      .hero-photo-wrap,
+      .hero-photo-vignette,
+      .brand-plate,
+      .hero-wordmarks,
+      .frosted-pill,
+      .hero-avail,
+      .hero-stats,
+      .video-feature {
+        position: static;
+        left: auto;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        transform: none;
+      }
+
+      .mobile-topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: calc(10 * var(--u));
+        width: 100%;
+      }
+
+      .nav-pill {
+        height: calc(38 * var(--u));
+        padding: calc(3 * var(--u));
+        gap: 0;
+        flex: 1;
+        min-width: 0;
+        max-width: none;
+        justify-content: space-between;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+
+      .nav-pill::-webkit-scrollbar {
+        display: none;
+      }
+
+      .nav-slider {
+        height: calc(32 * var(--u));
+        top: calc(3 * var(--u));
+      }
+
+      .nav-link {
+        height: calc(32 * var(--u));
+        padding: 0 calc(6.5 * var(--u));
+        font-size: calc(10.5 * var(--u));
+      }
+
+      .hero-top-cta {
+        width: calc(40 * var(--u));
+        height: calc(40 * var(--u));
+        padding: 0;
+        border-radius: calc(10 * var(--u));
+        flex-shrink: 0;
+      }
+
+      .hero-top-cta .cta-text {
+        display: none;
+      }
+
+      .hero-top-cta .cta-icon-only {
+        display: inline;
+        font-size: calc(16 * var(--u));
+      }
+
+      .hero-schedule {
+        display: none;
+      }
+
+      .hero-title-block {
+        position: relative;
+        margin-top: calc(6 * var(--u));
+      }
+
+      .hero-title {
+        font-size: calc(62 * var(--u));
+      }
+
+      .hero-tag {
+        left: calc(198 * var(--u));
+        top: calc(12 * var(--u));
+        font-size: calc(13 * var(--u));
+      }
+
+      .hero-about {
+        width: 100%;
+      }
+
+      .hero-media-mobile {
+        position: relative;
+        width: 100%;
+        height: calc(470 * var(--u));
+        border-radius: calc(14 * var(--u));
+        overflow: hidden;
+        background: var(--paper);
+      }
+
+      .hero-photo-wrap {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .hero-photo-vignette {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        height: calc(130 * var(--u));
+      }
+
+      .brand-plate {
+        position: absolute;
+        left: calc(14 * var(--u));
+        right: calc(14 * var(--u));
+        top: 52%;
+        width: auto;
+        height: calc(58 * var(--u));
+        padding: 0 calc(14 * var(--u));
+      }
+
+      .brand-name {
+        font-size: calc(13.5 * var(--u));
+      }
+
+      .hero-wordmarks {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: calc(16 * var(--u));
+        width: 100%;
+        justify-content: center;
+        transform: none;
+        font-size: calc(10.5 * var(--u));
+        gap: calc(10 * var(--u));
+      }
+
+      .frosted-pill {
+        align-self: flex-start;
+      }
+
+      .hero-avail {
+        text-align: left;
+      }
+
+      .hero-stats {
+        width: 100%;
+        height: auto;
+        min-height: calc(196 * var(--u));
+      }
+
+      .video-feature {
+        width: 100%;
+      }
+
+      .divider-bar-inner {
+        width: 100%;
+        padding: 0 calc(18 * var(--u));
+        height: calc(74 * var(--u));
+        font-size: calc(10.5 * var(--u));
+      }
+
+      .bar-right-label {
+        display: none;
+      }
+
+      .statement-section {
+        padding: calc(88 * var(--u)) calc(18 * var(--u)) calc(100 * var(--u));
+      }
+
+      .statement-text {
+        font-size: calc(28 * var(--u));
+        line-height: 1.32;
+      }
+
+      .statement-sub {
+        margin-top: calc(54 * var(--u));
+        font-size: calc(17 * var(--u));
+      }
+
+      .panels-section {
+        padding: 0 calc(14 * var(--u)) calc(72 * var(--u));
+      }
+
+      .bordered-panel {
+        width: 100%;
+        padding: calc(22 * var(--u));
+      }
+
+      .tariffs-grid,
+      .tariff-cards,
+      .amulets-grid,
+      .reviews-layout,
+      .reviews-grid,
+      .contacts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .glass-tile.tile-2 {
+        display: none;
+      }
+
+      .glass-tile.tile-1 {
+        width: calc(62 * var(--u));
+        height: calc(62 * var(--u));
+        top: calc(-6 * var(--u));
+        right: 0;
+      }
+
+      .panel-heading {
+        font-size: calc(36 * var(--u));
+      }
+
+      .section-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .section-title-md {
+        font-size: calc(30 * var(--u));
+      }
+
+      .section-note {
+        text-align: left;
+      }
+
+      .editorial-portrait-card {
+        min-height: calc(340 * var(--u));
+      }
+
+      .gallery-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-strip .gallery-thumb:last-child {
+        grid-column: span 2;
+        aspect-ratio: 16 / 10;
+      }
+
+      .contact-phone {
+        font-size: calc(28 * var(--u));
+      }
+
+      .payment-box {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .qr-frame {
+        margin: 0 auto;
+      }
+
+      .site-footer {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: calc(8 * var(--u));
+      }
+    }
+
+    @media (min-width: 761px) {
+      .mobile-topbar,
+      .hero-media-mobile {
+        display: contents;
+      }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+      .statement-text .word {
+        color: var(--light) !important;
+      }
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ==================== SECTION 1: HERO ==================== -->
+  <header class="hero-wrap" id="top">
+    <div class="hero">
+      <div class="mobile-topbar">
+        <nav class="nav-pill" aria-label="Основная навигация" data-hero-anim="nav">
+          <div class="nav-slider" aria-hidden="true"></div>
+          <a href="#top" class="nav-link is-active">Главная</a>
+          <a href="#tariffs" class="nav-link">Тарифы</a>
+          <a href="#amulets" class="nav-link">Амулеты</a>
+          <a href="#reviews" class="nav-link">Отзывы</a>
+          <a href="#contacts" class="nav-link">Контакты</a>
+        </nav>
+
+        <a
+          href="https://www.tinkoff.ru/rm/r_KeRhoHsCoO.DajkYzTJcp/g3pJr48522"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-black hero-top-cta"
+          data-hero-anim="item"
+          aria-label="Оплатить консультацию"
+        >
+          <span class="cta-text">Оплатить ↗</span>
+          <span class="cta-icon-only">↗</span>
+        </a>
+      </div>
+
+      <div class="hero-schedule" data-hero-anim="item">
+        Онлайн-приём
+        <span>Пн–Вс · Круглосуточно</span>
+      </div>
+
+      <div class="hero-title-block">
+        <h1 class="hero-title">
+          <span class="line-mask"><span class="line-inner">ТАРО</span></span>
+          <span class="line-mask"><span class="line-inner">МАГИЯ</span></span>
+        </h1>
+        <span class="hero-tag" data-hero-anim="item">(24/7)</span>
+      </div>
+
+      <div class="hero-about" data-hero-anim="item">
+        <div class="hero-kicker"><span class="dot"></span>(О МАСТЕРЕ)</div>
+        <p class="hero-desc">
+          Ответы на важные вопросы через гадание на классических картах и картах Таро.
+        </p>
+        <a
+          href="https://wa.me/79886660047"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-black"
+        >
+          Написать в WhatsApp ↗
+        </a>
+      </div>
+
+      <div class="hero-media-mobile">
+        <div class="hero-photo-wrap" id="heroPhotoWrap">
+          <img
+            src="assets/gallery_12.png"
+            alt="Эльвира Тлевцежева — таролог и мастер раскладов"
+            class="hero-photo"
+          />
+        </div>
+        <div class="hero-photo-vignette" aria-hidden="true"></div>
+
+        <div class="brand-plate" data-hero-anim="item">
+          <div class="brand-plate-left">
+            <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L14.6 9.4L22 12L14.6 14.6L12 22L9.4 14.6L2 12L9.4 9.4L12 2Z" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+            </svg>
+            <span class="brand-name">ЭЛЬВИРА ТЛЕВЦЕЖЕВА</span>
+          </div>
+          <a href="#contacts" class="brand-menu-btn" aria-label="Перейти к контактам">
+            <span></span>
+            <span></span>
+          </a>
+        </div>
+
+        <div class="hero-wordmarks" data-hero-anim="item">
+          <span>Таро</span>
+          <span class="sep">·</span>
+          <span>Классические карты</span>
+          <span class="sep">·</span>
+          <span>Обряды</span>
+        </div>
+      </div>
+
+      <div class="frosted-pill" data-hero-anim="item">
+        <span class="check-disc" aria-hidden="true">
+          <svg width="11" height="11" viewBox="0 0 12 12" fill="none">
+            <path d="M2.2 6.2L4.8 8.8L9.8 3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Без иллюзий</span>
+      </div>
+
+      <div class="hero-avail" data-hero-anim="item">
+        На связи<br />
+        <span class="avail-line"><span class="pulse-dot"></span>круглосуточно</span>
+      </div>
+
+      <div class="hero-stats" data-hero-anim="item">
+        <div class="stat-dark">
+          <div>
+            <div class="stat-dark-num"><span data-count-to="24" data-suffix="/7">24/7</span></div>
+            <div class="stat-dark-sub">Онлайн-приём</div>
+          </div>
+          <div class="topic-grid">
+            <span class="topic-chip">Любовь</span>
+            <span class="topic-chip">Деньги</span>
+            <span class="topic-chip">Защита</span>
+            <span class="topic-chip">Судьба</span>
+            <span class="topic-chip">Выбор</span>
+            <span class="topic-chip">Работа</span>
+          </div>
+          <a
+            href="https://t.me/elviratlevtsezheva89886660047"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="stat-white-btn"
+          >
+            <span>Telegram</span>
+            <span>↗</span>
+          </a>
+        </div>
+
+        <div class="stat-photo">
+          <img src="assets/gallery_09.png" alt="Личный расклад со свечами" />
+          <div class="stat-photo-overlay">
+            <div class="stat-photo-top">Личный формат · 01/03</div>
+            <div class="stat-photo-bottom">
+              <div class="stat-photo-num"><span data-count-to="100" data-suffix="%">100%</span></div>
+              <div class="stat-photo-caption">Конфиденциально<br />и персонально</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-feature" data-hero-anim="item">
+        <div class="video-feature-meta">
+          <span>Видео-визитка</span>
+          <span class="muted">[2 мин]</span>
+        </div>
+        <div class="video-feature-title">
+          <span>Как я работаю</span>
+        </div>
+        <button type="button" class="video-card" id="openVideoBtn" aria-label="Смотреть видео о том, как проходит работа">
+          <img src="assets/gallery_11.jpeg" alt="Эльвира Тлевцежева за столом с картами Таро" />
+          <div class="video-card-shade"></div>
+          <span class="video-card-arrow" aria-hidden="true">↗</span>
+          <div class="video-card-bottom">
+            <div class="video-card-label">
+              <span>Подход и принципы</span>
+              <span>Смотреть</span>
+            </div>
+            <div class="video-progress-track">
+              <div class="video-progress-fill" id="videoProgressFill"></div>
+            </div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== SECTION 2: BAR & MANIFESTO ==================== -->
+  <div class="divider-bar">
+    <div class="divider-bar-inner">
+      <div>ПРИЁМ <span class="bar-muted">24/7</span></div>
+      <a href="#manifesto" class="scroll-cue">
+        <span>ЛИСТАЙТЕ ВНИЗ</span>
+        <span class="scroll-cue-circle" aria-hidden="true">↓</span>
+      </a>
+      <div class="bar-muted bar-right-label">ТОЧНОСТЬ И ТАКТ</div>
+    </div>
+  </div>
+
+  <section class="statement-section" id="manifesto">
+    <p class="statement-text" id="statementText">
+      Честный расклад не даёт иллюзий — он показывает реальную картину, скрытые причины и точные шаги, которые помогают вернуть ясность, защиту и уверенность в завтрашнем дне.
+    </p>
+    <p class="statement-sub">
+      Гадание на классических картах и Таро, личные консультации и амулеты.
+      <span class="dim">Работаю лично под ваш запрос.</span>
+    </p>
+  </section>
+
+  <!-- ==================== SECTION 3 & 4: PANELS ==================== -->
+  <main class="panels-section">
+    <!-- 3.1 Tariffs Panel -->
+    <section class="bordered-panel reveal-item" id="tariffs">
+      <div class="tariffs-grid">
+        <div class="panel-lead">
+          <div class="glass-tile tile-1" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M14 3V25M3 14H25M6.2 6.2L21.8 21.8M21.8 6.2L6.2 21.8" stroke="#F4F4F4" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="glass-tile tile-2" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+              <circle cx="8" cy="8" r="2.5" fill="#F4F4F4"/>
+              <circle cx="18" cy="8" r="2.5" fill="#F4F4F4"/>
+              <circle cx="8" cy="18" r="2.5" fill="#F4F4F4"/>
+              <circle cx="18" cy="18" r="2.5" fill="#F4F4F4"/>
+            </svg>
+          </div>
+          <h2 class="panel-heading">Тарифы<br />Личных<br />Консультаций</h2>
+          <p class="panel-copy">
+            Выберите удобный формат разбора. Все консультации проходят онлайн в Telegram, WhatsApp или по телефону — с полной конфиденциальностью.
+          </p>
+        </div>
+
+        <div class="tariff-cards">
+          <article class="tariff-card is-light">
+            <div>
+              <div class="tariff-top">
+                <span class="tariff-name">Базовый</span>
+              </div>
+              <div class="tariff-price"><span data-panel-count="1000">1 000</span> ₽</div>
+              <ul class="tariff-list">
+                <li>Краткая консультация</li>
+                <li>Лично одна тема</li>
+                <li>Персональный подход</li>
+              </ul>
+            </div>
+            <a
+              href="https://t.me/elviratlevtsezheva89886660047"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="tariff-btn"
+            >
+              <span>Оформить в Telegram</span>
+              <span>↗</span>
+            </a>
+          </article>
+
+          <article class="tariff-card is-dark">
+            <div>
+              <div class="tariff-top">
+                <span class="tariff-name">Расширенный</span>
+                <span class="tariff-badge">Топ</span>
+              </div>
+              <div class="tariff-price"><span data-panel-count="2500">2 500</span> ₽</div>
+              <ul class="tariff-list">
+                <li>Консультация 30 минут</li>
+                <li>Глубокий разбор ситуации</li>
+                <li>Персональный подход</li>
+              </ul>
+            </div>
+            <a
+              href="https://t.me/elviratlevtsezheva89886660047"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="tariff-btn"
+            >
+              <span>Оформить в Telegram</span>
+              <span>↗</span>
+            </a>
+          </article>
+
+          <article class="tariff-card is-charcoal">
+            <div>
+              <div class="tariff-top">
+                <span class="tariff-name">Премиум</span>
+              </div>
+              <div class="tariff-price"><span data-panel-count="5000">5 000</span> ₽</div>
+              <ul class="tariff-list">
+                <li>Консультация 1 час</li>
+                <li>Комплексный разбор сфер</li>
+                <li>Персональный подход</li>
+              </ul>
+            </div>
+            <a
+              href="https://t.me/elviratlevtsezheva89886660047"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="tariff-btn"
+            >
+              <span>Оформить в Telegram</span>
+              <span>↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.2 Amulets Catalog Panel -->
+    <section class="bordered-panel reveal-item" id="amulets">
+      <div class="section-header-row">
+        <h2 class="section-title-md">Амулеты и обряды</h2>
+        <p class="section-note">
+          Фирменные амулеты Эльвиры Тлевцежевой с индивидуальной настройкой. Наведите на карточку, чтобы увидеть детали в цвете.
+        </p>
+      </div>
+
+      <div class="amulets-grid">
+        <article class="amulet-card">
+          <div class="amulet-img-wrap">
+            <img src="assets/catalog_01.png" alt="Амулет Деньги от Эльвиры Тлевцежевой" />
+            <span class="amulet-tag">Амулет · ЭТ</span>
+          </div>
+          <div class="amulet-body">
+            <div class="amulet-head">
+              <h3 class="amulet-title">Деньги</h3>
+              <span class="amulet-price">25 000 ₽</span>
+            </div>
+            <p class="amulet-desc">
+              Открывает денежный канал, помогает выстроить устойчивый финансовый поток и притянуть новые возможности.
+            </p>
+            <div class="amulet-actions">
+              <a
+                href="https://www.sberbank.com/sms/pbpn?requisiteNumber=79886660047"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-white"
+              >
+                Оплатить ↗
+              </a>
+              <a
+                href="https://t.me/elviratlevtsezheva89886660047"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ghost"
+              >
+                Уточнить
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="amulet-card">
+          <div class="amulet-img-wrap">
+            <img src="assets/catalog_02.png" alt="Амулет Защита от Эльвиры Тлевцежевой" />
+            <span class="amulet-tag">Амулет · ЭТ</span>
+          </div>
+          <div class="amulet-body">
+            <div class="amulet-head">
+              <h3 class="amulet-title">Защита</h3>
+              <span class="amulet-price">25 000 ₽</span>
+            </div>
+            <p class="amulet-desc">
+              Индивидуальная энергетическая защита от негатива, зависти и нежелательного внешнего воздействия.
+            </p>
+            <div class="amulet-actions">
+              <a
+                href="https://www.sberbank.com/sms/pbpn?requisiteNumber=79886660047"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-white"
+              >
+                Оплатить ↗
+              </a>
+              <a
+                href="https://t.me/elviratlevtsezheva89886660047"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ghost"
+              >
+                Уточнить
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="amulet-card">
+          <div class="amulet-img-wrap">
+            <img src="assets/catalog_03.png" alt="Амулет Любовь от Эльвиры Тлевцежевой" />
+            <span class="amulet-tag">Амулет · ЭТ</span>
+          </div>
+          <div class="amulet-body">
+            <div class="amulet-head">
+              <h3 class="amulet-title">Любовь</h3>
+              <span class="amulet-price">25 000 ₽</span>
+            </div>
+            <p class="amulet-desc">
+              Открывает любовный канал, усиливает притяжение и помогает гармонизировать личные отношения.
+            </p>
+            <div class="amulet-actions">
+              <a
+                href="https://www.sberbank.com/sms/pbpn?requisiteNumber=79886660047"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-white"
+              >
+                Оплатить ↗
+              </a>
+              <a
+                href="https://t.me/elviratlevtsezheva89886660047"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ghost"
+              >
+                Уточнить
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4.1 Reviews & Achievements Panel -->
+    <section class="bordered-panel reveal-item" id="reviews">
+      <div class="section-header-row">
+        <h2 class="section-title-md">Отзывы и достижения</h2>
+        <p class="section-note">
+          Участие в конкурсах, дипломы, ТВ-съёмки и реальные отклики клиентов после консультаций.
+        </p>
+      </div>
+
+      <div class="reviews-layout">
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-quote">
+              «Пишу очередной отзыв о точности прогнозов Эльвиры… Очень приятные консультации, много полезной информации, есть над чем подумать. Эксперт вдохновляет, но не даёт иллюзорных прогнозов. Благодарю Вас за консультацию!»
+            </p>
+            <div class="review-author">
+              <img src="assets/reviews_01.jpeg" alt="Ангелина Иванова" class="review-avatar" />
+              <div>
+                <div class="review-name">Ангелина Иванова</div>
+                <div class="review-role">Постоянный клиент</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-quote">
+              «Консультация понравилась. Очень отзывчивый эксперт с искренним желанием помочь и разложить всё по полочкам.»
+            </p>
+            <div class="review-author">
+              <img src="assets/reviews_02.jpeg" alt="Михаил Петров" class="review-avatar" />
+              <div>
+                <div class="review-name">Михаил Петров</div>
+                <div class="review-role">Клиент</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-quote">
+              «Невероятные и самые точные прогнозы! Эксперт давно в избранных. Рекомендую от всей души!»
+            </p>
+            <div class="review-author">
+              <img src="assets/reviews_03.png" alt="Катя Ликова" class="review-avatar" />
+              <div>
+                <div class="review-name">Катя Ликова</div>
+                <div class="review-role">Бухгалтер</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-quote">
+              «Консультация прошла чётко: всё, что увидела Эльвира, так и есть — она подтвердила мои догадки и дала рекомендации, как себя вести в запутанных отношениях. Буду обращаться ещё!»
+            </p>
+            <div class="review-author">
+              <img src="assets/reviews_04.jpeg" alt="Евгения Павлова" class="review-avatar" />
+              <div>
+                <div class="review-name">Евгения Павлова</div>
+                <div class="review-role">Менеджер банка</div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="editorial-portrait-card">
+          <img src="assets/gallery_07.png" alt="Эльвира Тлевцежева — студийный портрет" />
+          <div class="editorial-portrait-caption">
+            <strong>Эльвира Тлевцежева</strong><br />
+            Личная практика, участие в проектах и ТВ-съёмках
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-strip" aria-label="Фотогалерея мастера">
+        <button type="button" class="gallery-thumb" data-lightbox="assets/hero_01.jpeg">
+          <img src="assets/hero_01.jpeg" alt="Эльвира Тлевцежева с картами Таро" />
+        </button>
+        <button type="button" class="gallery-thumb" data-lightbox="assets/gallery_10.png">
+          <img src="assets/gallery_10.png" alt="Расклад Таро при свечах" />
+        </button>
+        <button type="button" class="gallery-thumb" data-lightbox="assets/gallery_08.png">
+          <img src="assets/gallery_08.png" alt="Портрет Эльвиры Тлевцежевой" />
+        </button>
+        <button type="button" class="gallery-thumb" data-lightbox="assets/gallery_06.png">
+          <img src="assets/gallery_06.png" alt="Консультации по телефону 24/7" />
+        </button>
+        <button type="button" class="gallery-thumb" data-lightbox="assets/gallery_03.jpeg">
+          <img src="assets/gallery_03.jpeg" alt="Онлайн-приём клиентов" />
+        </button>
+      </div>
+    </section>
+
+    <!-- 4.2 Contacts & Payment Panel -->
+    <section class="bordered-panel reveal-item" id="contacts">
+      <div class="contacts-grid">
+        <div>
+          <div class="contact-kicker">Свяжитесь со мной</div>
+          <a href="tel:+79886660047" class="contact-phone">8 988 666 00 47</a>
+          <p class="contact-hours">
+            Пн–Пт: круглосуточно<br />
+            Сб–Вс: круглосуточно
+          </p>
+        </div>
+
+        <div>
+          <div class="contact-kicker">Мессенджеры и соцсети</div>
+          <div class="social-pills">
+            <a href="https://wa.me/79886660047" target="_blank" rel="noopener noreferrer" class="social-pill">WhatsApp ↗</a>
+            <a href="https://t.me/elviratlevtsezheva89886660047" target="_blank" rel="noopener noreferrer" class="social-pill">Telegram ↗</a>
+            <a href="https://m.vk.com/elviratlevtsezheva" target="_blank" rel="noopener noreferrer" class="social-pill">ВКонтакте ↗</a>
+            <a href="https://ok.ru/profile/578274259683" target="_blank" rel="noopener noreferrer" class="social-pill">Одноклассники ↗</a>
+            <a href="https://tiktok.com/elviratlevcezevaofficial" target="_blank" rel="noopener noreferrer" class="social-pill">TikTok ↗</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="contact-kicker">Быстрая оплата</div>
+          <div class="payment-box">
+            <div class="qr-frame">
+              <img src="assets/payment_03.png" alt="QR-код для оплаты через Сбербанк" />
+            </div>
+            <div class="payment-links">
+              <a
+                href="https://www.tinkoff.ru/rm/r_KeRhoHsCoO.DajkYzTJcp/g3pJr48522"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-white"
+              >
+                <span>Т-Банк (консультация)</span>
+                <span>↗</span>
+              </a>
+              <a
+                href="https://www.sberbank.com/sms/pbpn?requisiteNumber=79886660047"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ghost"
+              >
+                <span>Сбербанк (перевод)</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>© 2026 Эльвира Тлевцежева · Таро, гадание, магия онлайн</div>
+      <div>Все обращения строго конфиденциальны</div>
+    </footer>
+  </main>
+
+  <!-- Video Modal -->
+  <div class="modal-backdrop" id="videoModal" aria-hidden="true" role="dialog" aria-label="Видео о подходе к работе">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <div class="video-embed-wrap" id="videoEmbedWrap"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-label="Просмотр фотографии">
+    <div class="modal-dialog" style="width:auto;max-width:min(92vw,760px);background:#000;">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isRec = new URLSearchParams(window.location.search).get('rec') === '1';
+
+      /* ---------- 1. Sliding Nav Pill ---------- */
+      const nav = document.querySelector('.nav-pill');
+      const slider = document.querySelector('.nav-slider');
+      const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+      let activeLink = navLinks.find((l) => l.classList.contains('is-active')) || navLinks[0];
+
+      function moveSlider(target) {
+        if (!nav || !slider || !target) return;
+        const navRect = nav.getBoundingClientRect();
+        const tRect = target.getBoundingClientRect();
+        const x = tRect.left - navRect.left + nav.scrollLeft - parseFloat(getComputedStyle(nav).paddingLeft);
+        slider.style.width = `${tRect.width}px`;
+        slider.style.transform = `translateX(${x}px)`;
+      }
+
+      function setVisualActive(target) {
+        navLinks.forEach((l) => l.classList.remove('is-hovered'));
+        if (target) {
+          target.classList.add('is-hovered');
+          moveSlider(target);
+        }
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('mouseenter', () => setVisualActive(link));
+        link.addEventListener('focus', () => setVisualActive(link));
+        link.addEventListener('click', () => {
+          navLinks.forEach((l) => l.classList.remove('is-active'));
+          link.classList.add('is-active');
+          activeLink = link;
+          setVisualActive(link);
+        });
+      });
+
+      if (nav) {
+        nav.addEventListener('mouseleave', () => setVisualActive(activeLink));
+      }
+
+      window.addEventListener('resize', () => moveSlider(activeLink));
+      requestAnimationFrame(() => setVisualActive(activeLink));
+
+      /* ---------- 2. Statement Word Wrapping & Scroll Fill ---------- */
+      const statementEl = document.getElementById('statementText');
+      let words = [];
+      if (statementEl) {
+        const rawWords = statementEl.textContent.trim().split(/\s+/);
+        statementEl.innerHTML = rawWords.map((w) => `<span class="word">${w}</span>`).join(' ');
+        words = Array.from(statementEl.querySelectorAll('.word'));
+      }
+
+      function applyStatementProgress(progress) {
+        const total = words.length;
+        if (!total) return;
+        const edge = 3;
+        const head = progress * (total + edge);
+        for (let i = 0; i < total; i++) {
+          const t = Math.max(0, Math.min(1, (head - i) / edge));
+          const c = Math.round(111 + (244 - 111) * t);
+          words[i].style.color = `rgb(${c}, ${c}, ${c})`;
+        }
+      }
+
+      function updateScrollEffects() {
+        if (reducedMotion || isRec) return;
+
+        // Hero photo 0.12x parallax (desktop)
+        const photoWrap = document.getElementById('heroPhotoWrap');
+        if (photoWrap && window.innerWidth > 760) {
+          const y = Math.min(window.scrollY, 1000);
+          photoWrap.style.transform = `translate3d(0, ${y * 0.12}px, 0)`;
+        }
+
+        // Manifesto fill
+        if (statementEl) {
+          const rect = statementEl.getBoundingClientRect();
+          const vh = window.innerHeight;
+          const start = vh * 0.85;
+          const end = vh * 0.22;
+          const progress = Math.max(0, Math.min(1, (start - rect.top) / (start - end + rect.height * 0.45)));
+          applyStatementProgress(progress);
+        }
+      }
+
+      window.addEventListener('scroll', updateScrollEffects, { passive: true });
+      updateScrollEffects();
+
+      /* ---------- 3. Number Counter Utility ---------- */
+      function animateCounter(el, target, duration, suffix = '', formatSpaces = false) {
+        if (reducedMotion) {
+          el.textContent = (formatSpaces ? target.toLocaleString('ru-RU') : target) + suffix;
+          return;
+        }
+        const start = performance.now();
+        function step(now) {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          const val = Math.round(target * eased);
+          el.textContent = (formatSpaces ? val.toLocaleString('ru-RU') : val) + suffix;
+          if (t < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      /* ---------- 4. Load Animations (Web Animations API) ---------- */
+      if (!reducedMotion) {
+        document.querySelectorAll('.line-inner').forEach((line, idx) => {
+          line.animate(
+            [
+              { transform: 'translateY(105%)', opacity: 0 },
+              { transform: 'translateY(0%)', opacity: 1 }
+            ],
+            {
+              duration: 1000,
+              delay: idx * 110,
+              easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+              fill: 'both'
+            }
+          );
+        });
+
+        const photoWrap = document.getElementById('heroPhotoWrap');
+        if (photoWrap) {
+          photoWrap.animate(
+            [
+              { transform: 'translateY(40px)', filter: 'blur(8px)', opacity: 0 },
+              { transform: 'translateY(0px)', filter: 'blur(0px)', opacity: 1 }
+            ],
+            {
+              duration: 1300,
+              easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+              fill: 'both'
+            }
+          );
+        }
+
+        if (nav) {
+          nav.animate(
+            [
+              { transform: 'translateY(-18px)', opacity: 0 },
+              { transform: 'translateY(0)', opacity: 1 }
+            ],
+            {
+              duration: 750,
+              easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+              fill: 'both'
+            }
+          );
+        }
+
+        document.querySelectorAll('[data-hero-anim="item"]').forEach((el, idx) => {
+          el.animate(
+            [
+              { transform: 'translateY(14px)', opacity: 0 },
+              { transform: 'translateY(0)', opacity: 1 }
+            ],
+            {
+              duration: 750,
+              delay: 140 + idx * 55,
+              easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+              fill: 'both'
+            }
+          );
+        });
+
+        const progFill = document.getElementById('videoProgressFill');
+        if (progFill) {
+          progFill.animate(
+            [{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }],
+            { duration: 1200, delay: 450, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'both' }
+          );
+        }
+
+        document.querySelectorAll('[data-count-to]').forEach((el) => {
+          const target = parseInt(el.dataset.countTo, 10);
+          const suffix = el.dataset.suffix || '';
+          animateCounter(el, target, 1400, suffix, false);
+        });
+      }
+
+      /* ---------- 5. Section Reveals & Price Counters ---------- */
+      const revealPanels = document.querySelectorAll('.reveal-item');
+      if (reducedMotion || isRec) {
+        revealPanels.forEach((p) => p.classList.add('is-visible'));
+      } else if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              entry.target.classList.add('is-visible');
+              entry.target.querySelectorAll('[data-panel-count]').forEach((numEl) => {
+                if (numEl.dataset.counted) return;
+                numEl.dataset.counted = '1';
+                animateCounter(numEl, parseInt(numEl.dataset.panelCount, 10), 1100, '', true);
+              });
+              io.unobserve(entry.target);
+            });
+          },
+          { threshold: 0.14 }
+        );
+        revealPanels.forEach((p) => io.observe(p));
+      } else {
+        revealPanels.forEach((p) => p.classList.add('is-visible'));
+      }
+
+      /* ---------- 6. Recorder Mode (?rec=1) ---------- */
+      if (isRec && !reducedMotion) {
+        const recStart = performance.now();
+        function recTick(now) {
+          const s = (now - recStart) / 1000;
+          const p = Math.max(0, Math.min(1, (s - 1.3) / 2.9));
+          applyStatementProgress(p);
+          if (s < 6) requestAnimationFrame(recTick);
+        }
+        requestAnimationFrame(recTick);
+      }
+
+      /* ---------- 7. Modals (YouTube Video & Gallery Lightbox) ---------- */
+      const videoModal = document.getElementById('videoModal');
+      const videoEmbedWrap = document.getElementById('videoEmbedWrap');
+      const openVideoBtn = document.getElementById('openVideoBtn');
+
+      const lightboxModal = document.getElementById('lightboxModal');
+      const lightboxImg = document.getElementById('lightboxImg');
+
+      function closeAllModals() {
+        if (videoModal) {
+          videoModal.classList.remove('is-open');
+          videoModal.setAttribute('aria-hidden', 'true');
+          videoEmbedWrap.innerHTML = '';
+        }
+        if (lightboxModal) {
+          lightboxModal.classList.remove('is-open');
+          lightboxModal.setAttribute('aria-hidden', 'true');
+        }
+      }
+
+      if (openVideoBtn) {
+        openVideoBtn.addEventListener('click', () => {
+          videoEmbedWrap.innerHTML =
+            '<iframe src="https://www.youtube.com/embed/xYUCvF5HLEc?autoplay=1&rel=0" title="Как я работаю — Эльвира Тлевцежева" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+          videoModal.classList.add('is-open');
+          videoModal.setAttribute('aria-hidden', 'false');
+        });
+      }
+
+      document.querySelectorAll('[data-lightbox]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          lightboxImg.src = btn.dataset.lightbox;
+          lightboxImg.alt = btn.querySelector('img')?.alt || '';
+          lightboxModal.classList.add('is-open');
+          lightboxModal.setAttribute('aria-hidden', 'false');
+        });
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+        btn.addEventListener('click', closeAllModals);
+      });
+
+      [videoModal, lightboxModal].forEach((modal) => {
+        if (!modal) return;
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeAllModals();
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeAllModals();
+      });
+    })();
+  </script>
+</body>
+</html>
